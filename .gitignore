@@ -1,4 +1,4 @@
+*.pkl
+*.pickle
 model.pkl
-.venv/
-__pycache__/
-*._pyc
+pipeline.pkl
